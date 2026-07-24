@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Sai Kaung San</h1>
 <h3 align="center">CS Student at Baruch College (CUNY) | Machine Learning Fellow @ Break Through Tech AI | Applied AI Engineering Fellow @ CodePath</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saichen22" alt="saichen22" /></a> </p>
 
 - 🔭 I’m currently working on **fullStackOpen**
 
